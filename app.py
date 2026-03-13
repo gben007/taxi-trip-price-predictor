@@ -12,7 +12,7 @@ from sklearn.preprocessing import PolynomialFeatures, StandardScaler
 
 st.set_page_config(page_title="Taxi Trip Price Predictor", page_icon="🚕", layout="wide")
 
-DEFAULT_DATASET = Path("/Users/gauravbeniwal/Downloads/Polynomial Regression/taxi_trip_pricing.csv")
+DEFAULT_DATASET = Path(__file__).resolve().parent / "taxi_trip_pricing.csv"
 TARGET_COLUMN = "Trip_Price"
 
 

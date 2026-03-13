@@ -11,6 +11,6 @@ streamlit run app.py
 
 By default, the app looks for:
 
-`/Users/gauravbeniwal/Downloads/Polynomial Regression/taxi_trip_pricing.csv`
+`taxi_trip_pricing.csv`
 
-You can also upload the CSV from the sidebar.
+You can also upload a CSV from the sidebar.
